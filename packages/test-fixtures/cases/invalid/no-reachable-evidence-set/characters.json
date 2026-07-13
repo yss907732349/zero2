@@ -1,0 +1,91 @@
+[
+  {
+    "characterId": "character:guide",
+    "publicProfile": {
+      "displayName": "Guide",
+      "occupation": "Archive custodian",
+      "relationshipToCase": "Introduces the synthetic investigation",
+      "summary": "A test-only guide for foundation validation."
+    },
+    "actingProfile": {
+      "personality": "Direct and composed",
+      "speechStyle": "Brief procedural sentences",
+      "values": [
+        "clarity",
+        "fairness"
+      ],
+      "stressResponses": [
+        "repeats the next valid action"
+      ],
+      "forbiddenExpressions": [
+        "claims unsupported facts"
+      ]
+    },
+    "knowledgeFactIds": [
+      "fact:entry"
+    ],
+    "beliefFactIds": [],
+    "protectedTopicIds": [],
+    "claimIds": [
+      "claim:guide-hint"
+    ],
+    "stateModelId": "state-model:guide",
+    "arcNodeIds": [
+      "arc:guide-entry"
+    ],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "characterId": "character:subject",
+    "publicProfile": {
+      "displayName": "Subject",
+      "occupation": "Archive technician",
+      "relationshipToCase": "Gave a false alibi",
+      "summary": "A synthetic interview subject used only in tests."
+    },
+    "actingProfile": {
+      "personality": "Guarded but observant",
+      "speechStyle": "Careful first-person answers",
+      "values": [
+        "reputation",
+        "loyalty"
+      ],
+      "stressResponses": [
+        "becomes defensive when the door log is cited"
+      ],
+      "forbiddenExpressions": [
+        "reveals system truth without authorization"
+      ]
+    },
+    "knowledgeFactIds": [
+      "fact:public-alibi",
+      "fact:keycard",
+      "fact:hidden-regret"
+    ],
+    "beliefFactIds": [
+      "fact:public-alibi"
+    ],
+    "protectedTopicIds": [
+      "topic:earlier-drill"
+    ],
+    "claimIds": [
+      "claim:subject-alibi"
+    ],
+    "stateModelId": "state-model:subject",
+    "arcNodeIds": [
+      "arc:subject-alibi",
+      "arc:subject-regret"
+    ],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  }
+]

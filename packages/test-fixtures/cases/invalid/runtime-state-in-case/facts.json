@@ -1,0 +1,112 @@
+[
+  {
+    "factId": "fact:entry",
+    "category": "event",
+    "statement": "The guide invites the detective to inspect the synthetic archive.",
+    "timeRef": "investigation start",
+    "locationId": "scene:archive-entrance",
+    "entityIds": [
+      "character:guide"
+    ],
+    "source": "objective",
+    "truthLevel": "objective",
+    "visibility": "public",
+    "supports": [
+      "lead:check-door"
+    ],
+    "contradicts": [],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "factId": "fact:public-alibi",
+    "category": "character",
+    "statement": "The subject claims the archive door stayed locked all night.",
+    "entityIds": [
+      "character:subject",
+      "claim:subject-alibi"
+    ],
+    "source": "heard",
+    "truthLevel": "subjective-belief",
+    "visibility": "discoverable",
+    "supports": [
+      "claim:subject-alibi"
+    ],
+    "contradicts": [],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "factId": "fact:keycard",
+    "category": "event",
+    "statement": "A keycard log proves the subject entered after the claimed lock time.",
+    "timeRef": "after lock time",
+    "locationId": "scene:archive-entrance",
+    "entityIds": [
+      "character:subject",
+      "evidence:door-log"
+    ],
+    "source": "objective",
+    "truthLevel": "objective",
+    "visibility": "discoverable",
+    "supports": [
+      "contradiction:door-alibi"
+    ],
+    "contradicts": [
+      "claim:subject-alibi"
+    ],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "factId": "fact:mud",
+    "category": "object",
+    "statement": "Clay on the threshold links the side corridor to the entry route.",
+    "locationId": "scene:archive-entrance",
+    "entityIds": [
+      "evidence:clay-mark"
+    ],
+    "source": "objective",
+    "truthLevel": "objective",
+    "visibility": "discoverable",
+    "supports": [],
+    "contradicts": [],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "factId": "fact:hidden-regret",
+    "category": "character",
+    "statement": "The subject privately regrets abandoning a colleague during an earlier drill.",
+    "entityIds": [
+      "character:subject"
+    ],
+    "source": "inferred",
+    "truthLevel": "subjective-belief",
+    "visibility": "system",
+    "supports": [],
+    "contradicts": [],
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  }
+]

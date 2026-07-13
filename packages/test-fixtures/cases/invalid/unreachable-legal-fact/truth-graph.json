@@ -1,0 +1,33 @@
+{
+  "truthGraphId": "truth-graph:synthetic",
+  "culpritId": "character:subject",
+  "legalRequiredFactIds": [
+    "fact:keycard",
+    "fact:sealed-ledger"
+  ],
+  "eventSequenceFactIds": [
+    "fact:entry",
+    "fact:keycard"
+  ],
+  "validEvidenceSets": [
+    [
+      "evidence:door-log"
+    ]
+  ],
+  "alternativeHypotheses": [
+    {
+      "hypothesisId": "hypothesis:side-corridor",
+      "statement": "The side corridor alone explains the entry.",
+      "requiredFactIds": [
+        "fact:mud"
+      ]
+    }
+  ],
+  "visibility": "system",
+  "authority": "case",
+  "provenance": {
+    "source": "synthetic foundation fixture",
+    "sourceId": "fixture:synthetic-foundation",
+    "createdAt": "2026-07-10T00:00:00.000Z"
+  }
+}

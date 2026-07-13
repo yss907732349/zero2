@@ -1,0 +1,149 @@
+{
+  "leads": [
+    {
+      "leadId": "lead:check-door",
+      "label": "Check the archive door log",
+      "sourceIds": [
+        "fact:entry"
+      ],
+      "targetType": "evidence",
+      "targetId": "evidence:door-log",
+      "unlockConditions": [
+        {
+          "schemaVersion": "condition.v1",
+          "op": "all",
+          "conditions": [
+            {
+              "kind": "knowledge",
+              "factId": "fact:entry",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "status": "available",
+      "visibility": "discoverable",
+      "authority": "case",
+      "provenance": {
+        "source": "synthetic foundation fixture",
+        "sourceId": "fixture:synthetic-foundation",
+        "createdAt": "2026-07-10T00:00:00.000Z"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "contradictionId": "contradiction:door-alibi",
+      "leftRefId": "claim:subject-alibi",
+      "rightRefId": "evidence:door-log",
+      "explanationFactIds": [
+        "fact:keycard"
+      ],
+      "detectedBySystem": true,
+      "playerAcknowledged": false,
+      "visibility": "discoverable",
+      "authority": "case",
+      "provenance": {
+        "source": "synthetic foundation fixture",
+        "sourceId": "fixture:synthetic-foundation",
+        "createdAt": "2026-07-10T00:00:00.000Z"
+      }
+    }
+  ],
+  "hiddenTruthNodes": [
+    {
+      "nodeId": "hidden-truth:subject-regret",
+      "characterId": "character:subject",
+      "titleInternal": "Earlier drill regret",
+      "revealedFactIds": [
+        "fact:hidden-regret"
+      ],
+      "prerequisiteKnowledge": [
+        {
+          "schemaVersion": "condition.v1",
+          "op": "all",
+          "conditions": [
+            {
+              "kind": "knowledge",
+              "factId": "fact:keycard",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "requiredEvidence": [
+        {
+          "schemaVersion": "condition.v1",
+          "op": "all",
+          "conditions": [
+            {
+              "kind": "evidence",
+              "evidenceId": "evidence:clay-mark",
+              "required": true
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "requiredCharacterState": [
+        {
+          "schemaVersion": "condition.v1",
+          "op": "all",
+          "conditions": [
+            {
+              "kind": "characterState",
+              "characterId": "character:subject",
+              "stateKey": "trust",
+              "equals": "trusted"
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "requiredTopicOrIntent": [
+        {
+          "schemaVersion": "condition.v1",
+          "op": "all",
+          "conditions": [
+            {
+              "kind": "topic",
+              "topicId": "topic:earlier-drill"
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "validApproachTypes": [
+        "empathetic-question"
+      ],
+      "failFeedbackPolicy": "Return bounded emotional resistance without revealing trigger details.",
+      "replayPolicy": "character_checkpoint",
+      "rewardIds": [
+        "fact:hidden-regret"
+      ],
+      "visibility": "system",
+      "authority": "case",
+      "provenance": {
+        "source": "synthetic foundation fixture",
+        "sourceId": "fixture:synthetic-foundation",
+        "createdAt": "2026-07-10T00:00:00.000Z"
+      }
+    }
+  ],
+  "characterStates": [
+    {
+      "characterId": "character:subject",
+      "trust": 0,
+      "defensiveness": 1,
+      "distress": 0,
+      "anger": 0,
+      "shame": 0,
+      "fatigue": 0,
+      "willingness": 0,
+      "unlockedClaimIds": [],
+      "refusedTopicIds": []
+    }
+  ]
+}

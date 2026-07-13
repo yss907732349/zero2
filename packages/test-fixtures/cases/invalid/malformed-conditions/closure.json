@@ -1,0 +1,40 @@
+{
+  "closurePolicyId": "closure:synthetic",
+  "minimumLegalConditions": [
+    {
+      "schemaVersion": "condition.v1",
+      "op": "all",
+      "conditions": [
+        {
+          "kind": "knowledge",
+          "factId": "fact:keycard",
+          "required": true
+        },
+        {
+          "kind": "evidence",
+          "evidenceId": "evidence:door-log",
+          "required": true
+        }
+      ],
+      "groups": []
+    }
+  ],
+  "eventScoreRules": [
+    {
+      "ruleId": "score-rule:keycard",
+      "factIds": [
+        "fact:keycard"
+      ],
+      "weight": 1
+    }
+  ],
+  "characterTruthExcludedFromLegalPass": true,
+  "postClosureInvestigationAllowed": true,
+  "visibility": "system",
+  "authority": "case",
+  "provenance": {
+    "source": "synthetic foundation fixture",
+    "sourceId": "fixture:synthetic-foundation",
+    "createdAt": "2026-07-10T00:00:00.000Z"
+  }
+}

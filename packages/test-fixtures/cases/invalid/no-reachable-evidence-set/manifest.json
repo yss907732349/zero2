@@ -1,0 +1,32 @@
+{
+  "caseId": "case:synthetic-foundation",
+  "version": "v0.1.0",
+  "title": "Synthetic Foundation Fixture",
+  "locale": "zh-CN",
+  "schemaVersion": "v3.0.0",
+  "mainCharacterIds": [
+    "character:guide",
+    "character:subject"
+  ],
+  "entryFactIds": [
+    "fact:entry",
+    "fact:public-alibi"
+  ],
+  "closurePolicyId": "closure:synthetic",
+  "contentHash": "sha256:034066306a8aff0eb9feab3a43f572043f4cdaf1d3d8b26b202eab9d34efdf61",
+  "files": {
+    "facts": "facts.json",
+    "characters": "characters.json",
+    "claims": "claims.json",
+    "evidence": "evidence.json",
+    "investigation": "investigation.json",
+    "truthGraph": "truth-graph.json",
+    "closure": "closure.json"
+  },
+  "testOnly": true,
+  "provenance": {
+    "source": "synthetic foundation fixture",
+    "sourceId": "fixture:synthetic-foundation",
+    "createdAt": "2026-07-10T00:00:00.000Z"
+  }
+}

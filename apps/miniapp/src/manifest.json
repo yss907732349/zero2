@@ -1,0 +1,14 @@
+{
+  "name": "AI人物调查",
+  "appid": "__UNI__SYNTHFOUND",
+  "description": "WeChat-only foundation shell for the AI character investigation Demo.",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "mp-weixin": {
+    "appid": "touristappid",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  }
+}

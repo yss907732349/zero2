@@ -1,0 +1,11 @@
+diff --git a/dist/uni-shared.cjs.js b/dist/uni-shared.cjs.js
+--- a/dist/uni-shared.cjs.js
++++ b/dist/uni-shared.cjs.js
+@@ -2646,6 +2646,7 @@ exports.ATTR_V_SHOW = ATTR_V_SHOW;
+ exports.BACKGROUND_COLOR = BACKGROUND_COLOR;
+ exports.BUILT_IN_TAGS = BUILT_IN_TAGS;
+ exports.BUILT_IN_TAG_NAMES = BUILT_IN_TAG_NAMES;
++exports.H5_BUILT_IN_TAG_NAMES = BUILT_IN_TAG_NAMES;
+ exports.COMPONENT_NAME_PREFIX = COMPONENT_NAME_PREFIX;
+ exports.COMPONENT_PREFIX = COMPONENT_PREFIX;
+ exports.COMPONENT_SELECTOR_PREFIX = COMPONENT_SELECTOR_PREFIX;

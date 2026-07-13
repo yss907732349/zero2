@@ -1,0 +1,81 @@
+[
+  {
+    "evidenceId": "evidence:door-log",
+    "name": "Archive door log",
+    "observableDescription": "A synthetic access log with one after-hours entry.",
+    "sceneId": "scene:archive-entrance",
+    "discoveryConditions": [
+      {
+        "schemaVersion": "condition.v1",
+        "op": "all",
+        "conditions": [
+          {
+            "kind": "knowledge",
+            "factId": "fact:entry",
+            "required": true
+          }
+        ],
+        "groups": []
+      }
+    ],
+    "supportsFactIds": [
+      "fact:keycard"
+    ],
+    "contradictsClaimIds": [
+      "claim:subject-alibi"
+    ],
+    "emotionalMeaningByCharacter": {
+      "character:guide": [
+        "confirms the next investigative route"
+      ],
+      "character:subject": [
+        "threatens the public alibi"
+      ]
+    },
+    "playerVisibleAfterDiscovery": true,
+    "visibility": "discoverable",
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "evidenceId": "evidence:clay-mark",
+    "name": "Clay mark",
+    "observableDescription": "A synthetic trace on the archive threshold.",
+    "sceneId": "scene:archive-entrance",
+    "discoveryConditions": [
+      {
+        "schemaVersion": "condition.v1",
+        "op": "all",
+        "conditions": [
+          {
+            "kind": "knowledge",
+            "factId": "fact:entry",
+            "required": true
+          }
+        ],
+        "groups": []
+      }
+    ],
+    "supportsFactIds": [
+      "fact:mud"
+    ],
+    "contradictsClaimIds": [],
+    "emotionalMeaningByCharacter": {
+      "character:subject": [
+        "recalls the earlier drill"
+      ]
+    },
+    "playerVisibleAfterDiscovery": true,
+    "visibility": "discoverable",
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  }
+]

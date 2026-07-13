@@ -1,0 +1,31 @@
+{
+  "name": "@ai-detective/workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "dev:api": "pnpm --filter @ai-detective/api dev",
+    "dev:wechat": "pnpm --filter @ai-detective/miniapp dev:mp-weixin",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "validate:cases": "pnpm --filter @ai-detective/case-schema validate:fixtures",
+    "check:boundaries": "tsx scripts/check-workspace-boundaries.ts",
+    "check:hygiene": "tsx scripts/check-hygiene.ts",
+    "build:wechat": "pnpm --filter @ai-detective/miniapp build:mp-weixin",
+    "verify:wechat-output": "tsx scripts/verify-wechat-output.ts",
+    "health:api": "tsx scripts/check-api-health.ts",
+    "check:release-content": "tsx scripts/check-release-content.ts",
+    "check": "pnpm typecheck && pnpm test && pnpm validate:cases && pnpm check:boundaries && pnpm check:hygiene && pnpm health:api && pnpm build:wechat && pnpm verify:wechat-output && pnpm check:release-content"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.15",
+    "pnpm": "11.7.0",
+    "tsx": "4.20.3",
+    "typescript": "5.8.3",
+    "vitest": "3.2.4"
+  }
+}

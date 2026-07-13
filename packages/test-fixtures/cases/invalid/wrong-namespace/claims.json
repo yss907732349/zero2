@@ -1,0 +1,62 @@
+[
+  {
+    "claimId": "claim:guide-hint",
+    "speakerId": "fact:entry",
+    "topicId": "topic:archive-entry",
+    "statement": "Start with the archive door and the public alibi.",
+    "truthStatus": "true",
+    "relatedFactIds": [
+      "fact:entry"
+    ],
+    "purpose": "inform",
+    "disclosureLevel": 0,
+    "retractConditions": [],
+    "replacementClaimIds": [],
+    "visibility": "public",
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  },
+  {
+    "claimId": "claim:subject-alibi",
+    "speakerId": "character:subject",
+    "topicId": "topic:alibi",
+    "statement": "I never entered the archive after it was locked.",
+    "truthStatus": "false",
+    "relatedFactIds": [
+      "fact:public-alibi"
+    ],
+    "purpose": "self_protect",
+    "disclosureLevel": 0,
+    "retractConditions": [
+      {
+        "schemaVersion": "condition.v1",
+        "op": "all",
+        "conditions": [
+          {
+            "kind": "knowledge",
+            "factId": "fact:keycard",
+            "required": true
+          },
+          {
+            "kind": "evidence",
+            "evidenceId": "evidence:door-log",
+            "required": true
+          }
+        ],
+        "groups": []
+      }
+    ],
+    "replacementClaimIds": [],
+    "visibility": "discoverable",
+    "authority": "case",
+    "provenance": {
+      "source": "synthetic foundation fixture",
+      "sourceId": "fixture:synthetic-foundation",
+      "createdAt": "2026-07-10T00:00:00.000Z"
+    }
+  }
+]

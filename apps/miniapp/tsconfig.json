@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@dcloudio/types"],
+    "allowJs": false,
+    "jsx": "preserve",
+    "moduleResolution": "Bundler",
+    "noEmit": true
+  },
+  "include": ["env.d.ts", "src/**/*.ts", "src/**/*.vue", "vite.config.ts"]
+}

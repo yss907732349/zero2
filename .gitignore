@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+.vite/
+.uni/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+apps/miniapp/unpackage/
+apps/miniapp/dist/
